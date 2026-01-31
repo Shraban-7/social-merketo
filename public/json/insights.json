@@ -1,0 +1,1063 @@
+{
+    "data": [
+      {
+        "name": "total_video_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 680
+          }
+        ],
+        "title": "Lifetime Total Video Views",
+        "description": "Lifetime: Total number of times your video was viewed for 3 seconds or viewed to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views/lifetime"
+      },
+      {
+        "name": "total_video_views_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 664
+          }
+        ],
+        "title": "Lifetime Unique Video Views",
+        "description": "Lifetime: Number of unique people who viewed your video for 3 seconds or viewed to the end, whichever came first. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_views_unique/lifetime"
+      },
+      {
+        "name": "total_video_views_autoplayed",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 658
+          }
+        ],
+        "title": "Lifetime Auto-Played Video Views",
+        "description": "Lifetime: Number of times your video started automatically playing and people viewed it for 3 seconds or viewed it to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views_autoplayed/lifetime"
+      },
+      {
+        "name": "total_video_views_clicked_to_play",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 22
+          }
+        ],
+        "title": "Lifetime Clicked-to-Play Video Views",
+        "description": "Lifetime: Number of times people clicked to play your video and viewed it for 3 seconds or viewed it to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views_clicked_to_play/lifetime"
+      },
+      {
+        "name": "total_video_views_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 680
+          }
+        ],
+        "title": "Lifetime Organic Video Views",
+        "description": "Lifetime: Number of times your video was viewed for 3 seconds or viewed to the end, whichever came first, without any paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views_organic/lifetime"
+      },
+      {
+        "name": "total_video_views_organic_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 664
+          }
+        ],
+        "title": "Lifetime Unique Organic Video Views",
+        "description": "Lifetime: Number unique viewers who viewed for 3 seconds or viewed to the end, whichever came first, without any paid promotion. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_views_organic_unique/lifetime"
+      },
+      {
+        "name": "total_video_views_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid Video Views",
+        "description": "Lifetime: Number of times your video was viewed for 3 seconds or viewed to the end, whichever came first, after paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views_paid/lifetime"
+      },
+      {
+        "name": "total_video_views_paid_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Unique Paid Video Views",
+        "description": "Lifetime: Number of unique viewers who viewed for 3 seconds or viewed to the end, whichever came first, after paid promotion. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_views_paid_unique/lifetime"
+      },
+      {
+        "name": "total_video_views_sound_on",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 590
+          }
+        ],
+        "title": "Lifetime Video Views with sound on",
+        "description": "Lifetime: Number of times your video sound was turned on and was viewed for 3 seconds or viewed to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_views_sound_on/lifetime"
+      },
+      {
+        "name": "total_video_views_by_distribution_type",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "page_owned": 664,
+              "shared": 16
+            }
+          }
+        ],
+        "title": "Lifetime Video Views by Distribution Type (page_owned/shared/crossposted)",
+        "description": "Lifetime video views by distribution type. On asset level, there are three possible distribution types: (page_owned/shared/crossposted)",
+        "id": "1107725247316716/video_insights/total_video_views_by_distribution_type/lifetime"
+      },
+      {
+        "name": "total_video_view_time_by_distribution_type",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "page_owned": 23778649,
+              "shared": 821854
+            }
+          }
+        ],
+        "title": "Lifetime Video View Time (in ms) by Distribution Type (page_owned/shared/crossposted)",
+        "description": "Lifetime video view time (in ms) by distribution type. On asset level, there are three possible distribution types: (page_owned/shared/crossposted)",
+        "id": "1107725247316716/video_insights/total_video_view_time_by_distribution_type/lifetime"
+      },
+      {
+        "name": "total_video_view_time_by_country_id",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "Bangladesh (BD)": 355,
+              "India (IN)": 14,
+              "Saudi Arabia (SA)": 11,
+              "Malaysia (MY)": 9,
+              "Oman (OM)": 4,
+              "Qatar (QA)": 4,
+              "Singapore (SG)": 2,
+              "United Arab Emirates (AE)": 2,
+              "Kuwait (KW)": 2,
+              "Maldives (MV)": 0,
+              "Greece (GR)": 0,
+              "Bahrain (BH)": 0,
+              "France (FR)": 0,
+              "United Kingdom (GB)": 0,
+              "South Africa (ZA)": 0,
+              "Spain (ES)": 0,
+              "Egypt (EG)": 0,
+              "Italy (IT)": 0
+            }
+          }
+        ],
+        "title": "Lifetime Video View Time (in Minutes) by Country",
+        "description": "Lifetime video view time (in Minutes) by country.",
+        "id": "1107725247316716/video_insights/total_video_view_time_by_country_id/lifetime"
+      },
+      {
+        "name": "total_video_view_time_by_region_id",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "Dhaka Division - Bangladesh": 11775019,
+              "Chittagong Division - Bangladesh": 3677649,
+              "Sylhet Division - Bangladesh": 1955321,
+              "Khulna Division - Bangladesh": 1507069,
+              "Rajshahi Division - Bangladesh": 1235315,
+              "West Bengal - India": 780217,
+              "Rangpur Division - Bangladesh": 609070,
+              "Barisal Division - Bangladesh": 596186,
+              "Eastern Province - Saudi Arabia": 315380,
+              "Doha - Qatar": 247747,
+              "Riyadh Region - Saudi Arabia": 216806,
+              "Johor - Malaysia": 214616,
+              "Selangor - Malaysia": 187217,
+              "Singapore - Singapore": 175322,
+              "Ash Sharqiyah South Governorate - Oman": 166903,
+              "Capital Governorate - Kuwait": 139424,
+              "Makkah Region - Saudi Arabia": 131107,
+              "Abu Dhabi - United Arab Emirates": 129320,
+              "Pahang - Malaysia": 109465,
+              "Muscat Governorate - Oman": 51828,
+              "Kuala Lumpur - Malaysia": 41278,
+              "Assam - India": 40370,
+              "Najran Region - Saudi Arabia": 37256,
+              "Kaafu Atoll - Maldives": 32153,
+              "Al Batinah North Governorate - Oman": 30316,
+              "Attica (region) - Greece": 27151,
+              "Penang - Malaysia": 25428,
+              "Emirate of Sharjah - United Arab Emirates": 23838,
+              "Muharraq Governorate - Bahrain": 21702,
+              "Dhofar Governorate - Oman": 15082,
+              "Delhi - India": 14382,
+              "Sikkim - India": 8274,
+              "Île-de-France - France": 7779,
+              "Tripura - India": 6002,
+              "England - United Kingdom": 5477,
+              "Al Rayyan - Qatar": 5162,
+              "Eastern Cape - South Africa": 4401,
+              "Farwaniya Governorate - Kuwait": 4209,
+              "Emirate of Ajman - United Arab Emirates": 3670,
+              "Al Madinah Region - Saudi Arabia": 3646,
+              "Kedah - Malaysia": 3615,
+              "Cataluña - Spain": 2580,
+              "Ad Dakhiliyah Governorate - Oman": 2328,
+              "Punjab region - India": 2076,
+              "Andaman and Nicobar Islands - India": 1455
+            }
+          }
+        ],
+        "title": "Lifetime Video View Time (in ms) by Region ID",
+        "description": "Lifetime video view time (in ms) by region ID.",
+        "id": "1107725247316716/video_insights/total_video_view_time_by_region_id/lifetime"
+      },
+      {
+        "name": "total_video_view_time_by_age_bucket_and_gender",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "F.13-17": 26590,
+              "M.13-17": 368875,
+              "F.18-24": 487325,
+              "M.18-24": 5354459,
+              "F.25-34": 110762,
+              "M.25-34": 10012340,
+              "F.35-44": 340748,
+              "M.35-44": 6850264,
+              "M.45-54": 866424,
+              "F.55-64": 920,
+              "M.55-64": 57577,
+              "M.65+": 124219
+            }
+          }
+        ],
+        "title": "Lifetime Video View Time (in ms) by Age Bucket and Gender",
+        "description": "Lifetime video view time (in ms) by age bucket and gender.",
+        "id": "1107725247316716/video_insights/total_video_view_time_by_age_bucket_and_gender/lifetime"
+      },
+      {
+        "name": "total_video_play_count",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 1211
+          }
+        ],
+        "title": "Lifetime Video Play Count",
+        "description": "Lifetime Video Play Count.",
+        "id": "1107725247316716/video_insights/total_video_play_count/lifetime"
+      },
+      {
+        "name": "total_video_consumption_rate",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0.43257328990228
+          }
+        ],
+        "title": "Lifetime Video Consumption Rate",
+        "description": "The ratio of unique video views to total unique impressions.",
+        "id": "1107725247316716/video_insights/total_video_consumption_rate/lifetime"
+      },
+      {
+        "name": "total_video_complete_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 6
+          }
+        ],
+        "title": "Lifetime Total Video Watches at 95%",
+        "description": "Lifetime: Total number of times your video was watched at 95% of its length, including watches that skipped to this point. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_complete_views/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 6
+          }
+        ],
+        "title": "Lifetime Unique Video Watches at 95%",
+        "description": "Lifetime: Total number of unique people who watched your video at 95% of its length or more, including people that skipped to this point. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_unique/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_auto_played",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 6
+          }
+        ],
+        "title": "Lifetime Auto-Played Video Watches at 95%",
+        "description": "Lifetime: Number of times your video started automatically playing and people watched it at 95% of its length, including watches that skipped to this point. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_auto_played/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_clicked_to_play",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Clicked-to-Play Video Watches at 95%",
+        "description": "Lifetime: Number of times people clicked to play your video and watched it at 95% of its length, including watches that skipped to this point. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_clicked_to_play/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 6
+          }
+        ],
+        "title": "Lifetime Organic Watches at 95%",
+        "description": "Lifetime: Number of times your video was watches at 95% of
+                  its length without any paid promotion, including watches that skipped to this point. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_organic/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_organic_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 6
+          }
+        ],
+        "title": "Lifetime Organic Unique Watches at 95%",
+        "description": "Lifetime: The number of unique people who watched your video at 95% of its length without any paid promotion, including people that skipped to this point. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_organic_unique/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid Watches at 95%",
+        "description": "Lifetime: Number of times your video was watched at 95% of its length after paid promotion, including watches that skipped to this point. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_paid/lifetime"
+      },
+      {
+        "name": "total_video_complete_views_paid_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid Unique Watches at 95%",
+        "description": "Lifetime: The number of unique people who watched your video at 95% of its length after paid promotion, including people that skipped to this point. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_complete_views_paid_unique/lifetime"
+      },
+      {
+        "name": "video_asset_60s_video_view_total_count_by_is_monetizable",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "not_monetizable": 118
+            }
+          }
+        ],
+        "title": "Lifetime Total 60-second Views By Monetizable Status",
+        "description": "Lifetime: Total times video has been viewed greater than 60-second grouped by whether or not they were monetizable.",
+        "id": "1107725247316716/video_insights/video_asset_60s_video_view_total_count_by_is_monetizable/lifetime"
+      },
+      {
+        "name": "total_video_60s_excludes_shorter_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 118
+          }
+        ],
+        "title": "Lifetime Total 60-Second Views for videos 60 seconds or longer",
+        "description": "Lifetime: Total number of times your video was viewed for 60 seconds only if the video is 60 seconds or longer.",
+        "id": "1107725247316716/video_insights/total_video_60s_excludes_shorter_views/lifetime"
+      },
+      {
+        "name": "total_video_30s_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 203
+          }
+        ],
+        "title": "Lifetime Total 30-Second Views",
+        "description": "Lifetime: Total number of times your video was viewed for 30 seconds or 97% of the video if video is less than 30 seconds. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_30s_views/lifetime"
+      },
+      {
+        "name": "total_video_30s_views_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 203
+          }
+        ],
+        "title": "Lifetime Unique 30-Second Views",
+        "description": "Lifetime: Number of unique people who viewed your video for 30 seconds or 97% of the video if video is less than 30 seconds. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_30s_views_unique/lifetime"
+      },
+      {
+        "name": "total_video_30s_views_auto_played",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 200
+          }
+        ],
+        "title": "Lifetime Auto-Played 30-Second Views",
+        "description": "Lifetime: Number of times your video started automatically playing and people viewed it for 30 seconds or 97% of the  video if video is less than 30 seconds. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_30s_views_auto_played/lifetime"
+      },
+      {
+        "name": "total_video_30s_views_clicked_to_play",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 3
+          }
+        ],
+        "title": "Lifetime Clicked-to-Play 30-Second Views",
+        "description": "Lifetime: Number of times people clicked to play your video and viewed it for 30 seconds or 97% of the video if video is less than 30 seconds. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_30s_views_clicked_to_play/lifetime"
+      },
+      {
+        "name": "total_video_30s_views_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 203
+          }
+        ],
+        "title": "Lifetime Organic 30-Second Views",
+        "description": "Lifetime: Number of times your video was viewed for 30 seconds or 97% of the video if video is less than 30 seconds without a paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_30s_views_organic/lifetime"
+      },
+      {
+        "name": "total_video_30s_views_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid 30-Second Views",
+        "description": "Lifetime: Number of times your video was viewed for 30 seconds or 97% of the video if video is less than 30 seconds after a paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_30s_views_paid/lifetime"
+      },
+      {
+        "name": "total_video_10s_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 410
+          }
+        ],
+        "title": "Lifetime Total 10-Second Views",
+        "description": "Lifetime: Total number of times your video was viewed for 10 seconds or viewed to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 397
+          }
+        ],
+        "title": "Lifetime Unique 10-Second Views",
+        "description": "Lifetime: Number of unique people who viewed your video for 10 seconds or viewed to the end, whichever came first. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_unique/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_auto_played",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 400
+          }
+        ],
+        "title": "Lifetime Auto-Played 10-Second Views",
+        "description": "Lifetime: Number of times your video started automatically playing and people viewed it for 10 seconds, or viewed it to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_auto_played/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_clicked_to_play",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 10
+          }
+        ],
+        "title": "Lifetime Clicked-to-Play 10-Second Views",
+        "description": "Lifetime: Number of times people clicked to play your video and viewed it for 10 seconds or viewed it to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_clicked_to_play/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 410
+          }
+        ],
+        "title": "Lifetime Organic 10-Second Views",
+        "description": "Lifetime: Number of times your video was viewed for 10 seconds or viewed to the end, whichever came first, without a paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_organic/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid 10-Second Views",
+        "description": "Lifetime: Number of times your video was viewed for 10 seconds or viewed to the end, whichever came first, after a paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_paid/lifetime"
+      },
+      {
+        "name": "total_video_10s_views_sound_on",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 388
+          }
+        ],
+        "title": "Lifetime 10-Second Views with sound on",
+        "description": "Lifetime: Number of times your video sound was turned on and was viewed for 10 seconds or viewed to the end, whichever came first. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_10s_views_sound_on/lifetime"
+      },
+      {
+        "name": "total_video_15s_views",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 337
+          }
+        ],
+        "title": "Lifetime Total 15-Second Views",
+        "description": "Lifetime: Total number of times your video was viewed for at least 15 seconds.",
+        "id": "1107725247316716/video_insights/total_video_15s_views/lifetime"
+      },
+      {
+        "name": "total_video_retention_graph",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "0": 0.9912,
+              "1": 0.7544,
+              "2": 0.5676,
+              "3": 0.4544,
+              "4": 0.3794,
+              "5": 0.3088,
+              "6": 0.2588,
+              "7": 0.2353,
+              "8": 0.2132,
+              "9": 0.1941,
+              "10": 0.175,
+              "11": 0.1618,
+              "12": 0.1529,
+              "13": 0.1441,
+              "14": 0.1279,
+              "15": 0.125,
+              "16": 0.1176,
+              "17": 0.1044,
+              "18": 0.0853,
+              "19": 0.0809,
+              "20": 0.0779,
+              "21": 0.0706,
+              "22": 0.0676,
+              "23": 0.0676,
+              "24": 0.0603,
+              "25": 0.0559,
+              "26": 0.0544,
+              "27": 0.0456,
+              "28": 0.0441,
+              "29": 0.0397,
+              "30": 0.0397,
+              "31": 0.0368,
+              "32": 0.0382,
+              "33": 0.0368,
+              "34": 0.0353,
+              "35": 0.0338,
+              "36": 0.0338,
+              "37": 0.0338,
+              "38": 0.0221,
+              "39": 0.0059,
+              "40": 0.0044
+            }
+          }
+        ],
+        "title": "Lifetime Percentage of views at each interval (Video)",
+        "description": "Lifetime: Views of your video at each interval as a percentage of all views. This metric doesn&#039;t count views of videos while they were live. Retention graphs may show more viewers later in the video than at the beginning. People might start the video in the middle, skip ahead, save and rewatch it from that point, or other similar behaviors. (video asset) (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_retention_graph/lifetime"
+      },
+      {
+        "name": "total_video_retention_graph_autoplayed",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "0": 0.9924,
+              "1": 0.7614,
+              "2": 0.576,
+              "3": 0.459,
+              "4": 0.3875,
+              "5": 0.3146,
+              "6": 0.2644,
+              "7": 0.2416,
+              "8": 0.2188,
+              "9": 0.1991,
+              "10": 0.1793,
+              "11": 0.1657,
+              "12": 0.1565,
+              "13": 0.1474,
+              "14": 0.1307,
+              "15": 0.1277,
+              "16": 0.1201,
+              "17": 0.1064,
+              "18": 0.0866,
+              "19": 0.0821,
+              "20": 0.079,
+              "21": 0.0714,
+              "22": 0.0684,
+              "23": 0.0684,
+              "24": 0.0608,
+              "25": 0.0547,
+              "26": 0.0532,
+              "27": 0.0456,
+              "28": 0.0441,
+              "29": 0.0395,
+              "30": 0.0395,
+              "31": 0.0365,
+              "32": 0.038,
+              "33": 0.0365,
+              "34": 0.0365,
+              "35": 0.035,
+              "36": 0.035,
+              "37": 0.035,
+              "38": 0.0228,
+              "39": 0.0061,
+              "40": 0.0046
+            }
+          }
+        ],
+        "title": "Lifetime Percentage of auto-played views at each interval (Video)",
+        "description": "Lifetime: Auto-played views of your video at each interval as a percentage of all auto-played views. This metric doesn&#039;t count views of videos while they were live. Retention graphs may show more viewers later in the video than at the beginning. People might start the video in the middle, skip ahead, save and rewatch it from that point, or other similar behaviors. (video asset) (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_retention_graph_autoplayed/lifetime"
+      },
+      {
+        "name": "total_video_retention_graph_clicked_to_play",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "0": 0.9545,
+              "1": 0.5455,
+              "2": 0.3182,
+              "3": 0.3182,
+              "4": 0.1364,
+              "5": 0.1364,
+              "6": 0.0909,
+              "7": 0.0455,
+              "8": 0.0455,
+              "9": 0.0455,
+              "10": 0.0455,
+              "11": 0.0455,
+              "12": 0.0455,
+              "13": 0.0455,
+              "14": 0.0455,
+              "15": 0.0455,
+              "16": 0.0455,
+              "17": 0.0455,
+              "18": 0.0455,
+              "19": 0.0455,
+              "20": 0.0455,
+              "21": 0.0455,
+              "22": 0.0455,
+              "23": 0.0455,
+              "24": 0.0455,
+              "25": 0.0909,
+              "26": 0.0909,
+              "27": 0.0455,
+              "28": 0.0455,
+              "29": 0.0455,
+              "30": 0.0455,
+              "31": 0.0455,
+              "32": 0.0455,
+              "33": 0.0455,
+              "34": 0,
+              "35": 0,
+              "36": 0,
+              "37": 0,
+              "38": 0,
+              "39": 0,
+              "40": 0
+            }
+          }
+        ],
+        "title": "Lifetime Percentage of views clicked-to-play at each interval (Video)",
+        "description": "Lifetime: Clicked-to-play views of your video at each interval as a percentage of all clicked-to-play views. This metric doesn&#039;t count views of videos while they were live. Retention graphs may show more viewers later in the video than at the beginning. People might start the video in the middle, skip ahead, save and rewatch it from that point, or other similar behaviors. (video asset) (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_retention_graph_clicked_to_play/lifetime"
+      },
+      {
+        "name": "total_video_retention_graph_gender_male",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "0": 0.9907,
+              "1": 0.757,
+              "2": 0.5759,
+              "3": 0.4659,
+              "4": 0.3885,
+              "5": 0.3142,
+              "6": 0.2632,
+              "7": 0.2384,
+              "8": 0.2167,
+              "9": 0.1966,
+              "10": 0.1765,
+              "11": 0.1625,
+              "12": 0.1533,
+              "13": 0.1455,
+              "14": 0.1285,
+              "15": 0.1254,
+              "16": 0.1176,
+              "17": 0.1053,
+              "18": 0.0867,
+              "19": 0.082,
+              "20": 0.0789,
+              "21": 0.0712,
+              "22": 0.0681,
+              "23": 0.0681,
+              "24": 0.0604,
+              "25": 0.0557,
+              "26": 0.0526,
+              "27": 0.0449,
+              "28": 0.0433,
+              "29": 0.0387,
+              "30": 0.0387,
+              "31": 0.0356,
+              "32": 0.0372,
+              "33": 0.0356,
+              "34": 0.0341,
+              "35": 0.0325,
+              "36": 0.0325,
+              "37": 0.0325,
+              "38": 0.0217,
+              "39": 0.0062,
+              "40": 0.0046
+            }
+          }
+        ],
+        "title": "Lifetime Percentage of male views at each interval (Video)",
+        "description": "Lifetime: Views of your video by male viewers at each interval as a percentage of all male views. This metric doesn&#039;t count views of videos while they were live. Retention graphs may show more viewers later in the video than at the beginning. People might start the video in the middle, skip ahead, save and rewatch it from that point, or other similar behaviors. (video asset) (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_retention_graph_gender_male/lifetime"
+      },
+      {
+        "name": "total_video_retention_graph_gender_female",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "0": 1,
+              "1": 0.7059,
+              "2": 0.4118,
+              "3": 0.2353,
+              "4": 0.2059,
+              "5": 0.2059,
+              "6": 0.1765,
+              "7": 0.1765,
+              "8": 0.1471,
+              "9": 0.1471,
+              "10": 0.1471,
+              "11": 0.1471,
+              "12": 0.1471,
+              "13": 0.1176,
+              "14": 0.1176,
+              "15": 0.1176,
+              "16": 0.1176,
+              "17": 0.0882,
+              "18": 0.0588,
+              "19": 0.0588,
+              "20": 0.0588,
+              "21": 0.0588,
+              "22": 0.0588,
+              "23": 0.0588,
+              "24": 0.0588,
+              "25": 0.0588,
+              "26": 0.0882,
+              "27": 0.0588,
+              "28": 0.0588,
+              "29": 0.0588,
+              "30": 0.0588,
+              "31": 0.0588,
+              "32": 0.0588,
+              "33": 0.0588,
+              "34": 0.0588,
+              "35": 0.0588,
+              "36": 0.0588,
+              "37": 0.0588,
+              "38": 0.0294,
+              "39": 0,
+              "40": 0
+            }
+          }
+        ],
+        "title": "Lifetime Percentage of female views at each interval (Video)",
+        "description": "Lifetime: Views of your video by female viewers at each interval as a percentage of all female views. This metric doesn&#039;t count views of videos while they were live. Retention graphs may show more viewers later in the video than at the beginning. People might start the video in the middle, skip ahead, save and rewatch it from that point, or other similar behaviors. (video asset) (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_retention_graph_gender_female/lifetime"
+      },
+      {
+        "name": "total_video_avg_time_watched",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 20314
+          }
+        ],
+        "title": "Lifetime Average time video viewed",
+        "description": "Lifetime: Average time video viewed (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_avg_time_watched/lifetime"
+      },
+      {
+        "name": "total_video_view_total_time",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 24600503
+          }
+        ],
+        "title": "Lifetime Total Video View Time (in ms)",
+        "description": "Lifetime: Total time (in ms) video has been viewed. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_view_total_time/lifetime"
+      },
+      {
+        "name": "total_video_view_total_time_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 24600503
+          }
+        ],
+        "title": "Lifetime Total Organic Video View Time (in ms)",
+        "description": "Lifetime: Total time (in ms) video has been viewed in Feed or ticker or on your Page&#039;s Timeline. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_view_total_time_organic/lifetime"
+      },
+      {
+        "name": "total_video_view_total_time_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Total Paid Video View Time (in ms)",
+        "description": "Lifetime: Total time (in ms) video has been viewed after paid promotion. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_view_total_time_paid/lifetime"
+      },
+      {
+        "name": "total_video_impressions",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 1578
+          }
+        ],
+        "title": "Lifetime Video Total Impressions",
+        "description": "Lifetime: The number of impressions of the video. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions/lifetime"
+      },
+      {
+        "name": "total_video_impressions_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 1535
+          }
+        ],
+        "title": "Lifetime Video Total Reach",
+        "description": "Lifetime: The total number of people your video was served to. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_paid_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Video Paid Reach",
+        "description": "Lifetime: Number of people your advertised Page Video was served to. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_paid_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Video Paid Impressions",
+        "description": "Lifetime: Number of impressions of your Page Video in an Ad or Sponsored Story. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions_paid/lifetime"
+      },
+      {
+        "name": "total_video_impressions_organic_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 1516
+          }
+        ],
+        "title": "Lifetime Video organic reach",
+        "description": "Lifetime: Number of people who saw your Page Video in Feed or ticker, or on your Page&#039;s timeline. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_organic_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_organic",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 1555
+          }
+        ],
+        "title": "Lifetime Video Organic Impressions",
+        "description": "Lifetime: The number of impressions of your Video in Feed or ticker or on your Page&#039;s Timeline. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions_organic/lifetime"
+      },
+      {
+        "name": "total_video_impressions_viral_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 23
+          }
+        ],
+        "title": "Lifetime Video viral reach",
+        "description": "Lifetime: Number of people who saw your Page Video in a story from a friend. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_viral_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_viral",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 23
+          }
+        ],
+        "title": "Lifetime Video Viral Impressions",
+        "description": "Lifetime: The number of impressions of your Page Video in a story generated by a friend. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions_viral/lifetime"
+      },
+      {
+        "name": "total_video_impressions_fan_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 776
+          }
+        ],
+        "title": "Lifetime Video reach by people who like your Page",
+        "description": "Lifetime: Number of people who saw your Page video because they&#039;ve liked your Page (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_fan_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_fan",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 788
+          }
+        ],
+        "title": "Lifetime Video Impressions by people who have liked your Page",
+        "description": "Lifetime: Number of impressions of your Page Video to people who have liked your Page. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions_fan/lifetime"
+      },
+      {
+        "name": "total_video_impressions_fan_paid_unique",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Paid reach of a Video by people who like your Page",
+        "description": "Lifetime: Number of people who like your Page and who saw your Page Video in an ad or sponsored story. (Unique Users)",
+        "id": "1107725247316716/video_insights/total_video_impressions_fan_paid_unique/lifetime"
+      },
+      {
+        "name": "total_video_impressions_fan_paid",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": 0
+          }
+        ],
+        "title": "Lifetime Video Paid Impressions by people who have liked your Page",
+        "description": "Lifetime: Number of paid impressions of your Page Video Asset to people who have liked your Page. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_impressions_fan_paid/lifetime"
+      },
+      {
+        "name": "total_video_stories_by_action_type",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "share": 3,
+              "like": 125
+            }
+          }
+        ],
+        "title": "Lifetime Video Stories by action type",
+        "description": "Lifetime: Number of stories created about your Page Video, by action type. (Total Count)",
+        "id": "1107725247316716/video_insights/total_video_stories_by_action_type/lifetime"
+      },
+      {
+        "name": "total_video_reactions_by_type_total",
+        "period": "lifetime",
+        "values": [
+          {
+            "value": {
+              "like": 99,
+              "love": 26
+            }
+          }
+        ],
+        "title": "Lifetime Reactions by type",
+        "description": "Lifetime: The total number of reactions to your post by type.",
+        "id": "1107725247316716/video_insights/total_video_reactions_by_type_total/lifetime"
+      }
+    ]
+  }

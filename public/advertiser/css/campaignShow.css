@@ -1,0 +1,77 @@
+.insight-card {
+    padding: 10px;
+    font-size: 14px;
+    height: 250px;
+    /* Default height for medium and large screens */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Ensures content is spaced properly */
+}
+
+.custom-h4 {
+    font-size: 1.125rem;
+    font-weight: semibold;
+}
+
+
+
+/* Icon Styling */
+.custom-icon {
+    font-size: 2rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 8px;
+    margin: 5px;
+}
+
+@media (max-width: 576px) {
+
+    .insight-card,
+    .col-6 {
+        font-size: 12px;
+        padding: 5px;
+        height: 100px;
+        /* Ensure cards are the same height */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+
+
+
+    .custom-h4 {
+        font-size: 14px;
+        font-weight: semibold;
+    }
+
+    .custom-p {
+        font-size: 12px;
+        font-weight: lighter;
+        color: black !important;
+    }
+
+    .custom-icon {
+        font-size: 1rem;
+        position: absolute;
+        top: 0;
+        right: 0;
+        padding: 6px;
+        margin: 3px;
+    }
+}
+
+@media (min-width: 992px) {
+
+    /* Large screens */
+    .insight-card {
+        height: 100px;
+        /* Increase height for large screens */
+    }
+
+    .insight-card>h4 {
+        font-size: 24px;
+    }
+}

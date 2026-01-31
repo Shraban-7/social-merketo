@@ -1,0 +1,1 @@
+<img src="{{$src}}" {{ $attributes }} class="rounded-circle border" height="48" width="48">

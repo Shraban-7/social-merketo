@@ -1,0 +1,40 @@
+table{
+    border:1px #ddd solid;
+}
+
+table th,
+table td {
+    border: none !important;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #ddd;
+    /* Optional: Keep a light separator between rows */
+}
+
+/* Pill-shaped button with gradient */
+.download-btn {
+    padding: 8px 20px;
+    /* Adjust padding */
+    border-radius: 50px;
+    /* Make the button pill-shaped */
+    background: linear-gradient(90deg, #1c448f, #62bde7);
+    /* Blue to Indigo gradient */
+    color: white;
+    /* Text color */
+    border: none;
+    /* Remove default border */
+    font-size: 14px;
+    /* Adjust font size */
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+    /* Smooth transition */
+}
+
+/* Hover effect */
+.download-btn:hover {
+    background: linear-gradient(90deg, #2a5298, #1e3c72);
+    color: white !important;
+    /* Invert the gradient on hover */
+}
